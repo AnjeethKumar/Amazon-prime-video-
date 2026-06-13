@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prime Video Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#00050d;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    background:#00050d;
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.join-btn{
+    background:#1a98ff;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Common Section */
+
+.section{
+    display:flex;
+    height:100vh;
+}
+
+.left{
+    width:50%;
+    background:black;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.left h1{
+    font-size:50px;
+    margin-bottom:25px;
+}
+
+.left p{
+    font-size:24px;
+    line-height:1.5;
+    margin-bottom:35px;
+}
+
+.btn{
+    width:280px;
+    padding:18px;
+    border:none;
+    border-radius:8px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.right{
+    width:50%;
+}
+
+.right img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Third Section */
+
+.subscriptions{
+    display:flex;
+    padding:60px;
+    background:#00050d;
+}
+
+.sub-left{
+    width:50%;
+}
+
+.sub-left h1{
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+.sub-left p{
+    font-size:24px;
+    line-height:1.5;
+}
+
+.sub-right{
+    width:50%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.box{
+    background:linear-gradient(to right,#3d9ad1,#0f2c74);
+    height:170px;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+    background:#1a1a1a;
+    text-align:center;
+    padding:40px;
+}
+
+footer h2{
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#79bfff;
+    margin-bottom:10px;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+    <div class="logo">prime video</div>
+
+    <ul class="nav-links">
+        <li>Home</li>
+        <li>Movies</li>
+        <li>TV Shows</li>
+        <li>Live TV</li>
+        <li>Subscriptions</li>
+    </ul>
+
+    <button class="join-btn">Join Prime</button>
+</nav>
+
+<!-- PHOTO 1 -->
+
+<section class="section">
+
+    <div class="left">
+        <h1>Welcome to Prime Video</h1>
+
+        <p>
+            Join Prime to watch the latest movies,
+            TV shows and award-winning Amazon Originals
+        </p>
+
+        <button class="btn">
+            Sign in to join Prime
+        </button>
+    </div>
+
+    <div class="right">
+        <img src="https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg">
+    </div>
+
+</section>
+
+<!-- PHOTO 2 -->
+
+<section class="section">
+
+    <div class="left">
+        <h1>Movie rentals on Prime Video</h1>
+
+        <p>
+            Early Access to new movies,
+            before digital subscription
+        </p>
+
+        <button class="btn">
+            Rent now
+        </button>
+    </div>
+
+    <div class="right">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200">
+    </div>
+
+</section>
+
+<!-- PHOTO 3 -->
+
+<section class="subscriptions">
+
+    <div class="sub-left">
+
+        <h1>
+            Your favorite subscriptions
+            all in one place
+        </h1>
+
+        <p>
+            Customers can subscribe to get access to a variety of premium and specialty content, easily accessible within the Prime Video app
+        </p>
+
+    </div>
+
+    <div class="sub-right">
+
+        <div class="box">Apple TV</div>
+        <div class="box">MovieSphere+</div>
+        <div class="box">Lionsgate</div>
+
+        <div class="box">Goldmines</div>
+        <div class="box">Anime Times</div>
+        <div class="box">Manorama</div>
+
+        <div class="box">Chaupal</div>
+        <div class="box">BBC Player</div>
+        <div class="box">NBA Pass</div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <h2>prime video</h2>
+
+    <p>
+        Terms and Privacy Notice |
+        Send us feedback |
+        Help
+    </p>
+
+    <span>
+        © 1996-2026, Amazon.com, Inc. or its affiliates
+    </span>
+
+</footer>
+
+</body>
+</html>
